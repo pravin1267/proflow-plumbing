@@ -1,0 +1,104 @@
+[
+  {
+    "id": "emergency-plumbing",
+    "title": "Emergency Plumbing",
+    "slug": "emergency-plumbing",
+    "shortDescription": "24/7 rapid response for burst pipes, flooding, or critical failures. We're on our way.",
+    "longDescription": "When a pipe bursts, a sewer backs up, or water starts pouring into your living room, you don't have time to wait. ProFlow's certified emergency plumbers are on standby 24 hours a day, 365 days a year, to prevent property destruction and restore safety. We dispatch fully stocked service vehicles to your location immediately, ensuring that we resolve the crisis in a single trip.",
+    "icon": "assets/images/services/emergency.svg",
+    "featured": true,
+    "includedTasks": [
+      "Burst pipe isolation and replacement",
+      "Sewer backup and overflow cleanup",
+      "Main water shut-off valve servicing",
+      "Emergency sump pump repairs",
+      "Slab leak containment"
+    ],
+    "pricingNote": "Upfront diagnostics are quoted prior to dispatch. Emergency surcharges apply after hours and are fully disclosed."
+  },
+  {
+    "id": "leak-repair",
+    "title": "Leak Detection & Repair",
+    "slug": "leak-repair",
+    "shortDescription": "High-tech acoustic leak isolation and quality copper or PEX pipe line repair services.",
+    "longDescription": "Hidden leaks behind walls or underneath concrete slabs can quietly rot your home's foundation and spike your water bill. We use advanced thermal imaging and acoustic sensors to locate leaks non-invasively. Once located, our technicians swap corroded lines for durable copper or high-grade flexible PEX piping, leaving you with permanent peace of mind.",
+    "icon": "assets/images/services/leak-repair.svg",
+    "featured": true,
+    "includedTasks": [
+      "Non-destructive thermal/acoustic detection",
+      "Copper, PEX, and PVC pipe repiping",
+      "Wall and ceiling leak isolation",
+      "Water pressure testing and regulation",
+      "Slab leak repair options"
+    ],
+    "pricingNote": "Flat-rate detection pricing with comprehensive digital report. Repair costs depend on location and pipe material."
+  },
+  {
+    "id": "drain-cleaning",
+    "title": "Drain & Sewer Clearing",
+    "slug": "drain-cleaning",
+    "shortDescription": "Clog extraction and professional hydro-jetting to restore system flow to new performance.",
+    "longDescription": "Slow-moving drains are frustrating, while fully backed-up sewer pipes are a health hazard. We don't just punch a temporary hole through the blockage; we clear it entirely. Combining video camera pipe inspections with industrial-grade snakes and high-pressure hydro-jetting, we strip away grease, mineral deposits, and invasive tree roots from internal and external lines.",
+    "icon": "assets/images/services/drain-cleaning.svg",
+    "featured": true,
+    "includedTasks": [
+      "HD sewer camera visual inspection",
+      "Eco-friendly high-pressure hydro-jetting",
+      "Tree root removal and line cleaning",
+      "Sewer trap and mainline clearing",
+      "Kitchen and bathroom sink snaking"
+    ],
+    "pricingNote": "Standard snaking from $99. Hydro-jetting rates vary by pipe Length. Comes with a complimentary camera review."
+  },
+  {
+    "id": "water-heaters",
+    "title": "Water Heaters",
+    "slug": "water-heaters",
+    "shortDescription": "Expert setup and repair of energy-efficient tankless or traditional gas/electric systems.",
+    "longDescription": "Waking up to a freezing cold shower is a warning sign. Whether your heater is leaking, making strange banging sounds, or past its 10-year lifespan, ProFlow can help. We repair and install top-tier energy-efficient water heaters, including gas-fired tanks, electric installations, and modern, space-saving tankless (on-demand) setups.",
+    "icon": "assets/images/services/water-heater.svg",
+    "featured": true,
+    "includedTasks": [
+      "Traditional tank unit replacement (40/50 gallon)",
+      "Tankless water heater installation and venting",
+      "Anode rod replacement and tank flushing",
+      "Gas thermocouple and pressure valve repairs",
+      "Thermal expansion tank configuration"
+    ],
+    "pricingNote": "All installations include municipal permit routing, eco-friendly old unit disposal, and a 6-year parts warranty."
+  },
+  {
+    "id": "pipe-relining",
+    "title": "Pipe Relining & Repair",
+    "slug": "pipe-relining",
+    "shortDescription": "Trenchless epoxy pipe coating that restores underground pipelines without digging your yard.",
+    "longDescription": "Replacing damaged underground sewer lines used to mean destroying your driveway, garden, and patio. Thanks to our trenchless pipe relining technology, we install an epoxy-saturated sleeve inside your broken pipe that cures in place, forming a brand-new, joint-free structural tube inside the old one. It is stronger, faster, and lasts for over 50 years.",
+    "icon": "assets/images/services/pipe-relining.svg",
+    "featured": true,
+    "includedTasks": [
+      "Trenchless pipe lining (Cured-In-Place-Pipe)",
+      "Spot repairs and epoxy coating seals",
+      "No-dig sewer line replacements",
+      "Main line pipe bursting option",
+      "Sewer pipe structural integrity testing"
+    ],
+    "pricingNote": "Trenchless pipe reconstruction avoids landscape repair costs. Standard quotes include a 10-year structural guarantee."
+  },
+  {
+    "id": "commercial-plumbing",
+    "title": "Commercial Plumbing",
+    "slug": "commercial-plumbing",
+    "shortDescription": "Scale-fitting systems management for offices, restaurants, retail malls, and schools.",
+    "longDescription": "Commercial facilities run on critical plumbing schedules. From grease trap cleaning and industrial water boilers to high-use restrooms and code violation corrections, our commercial plumbing team keeps your team operational. We work in shifts (evenings and weekends) so your business operations suffer zero downtime.",
+    "icon": "assets/images/services/commercial.svg",
+    "featured": true,
+    "includedTasks": [
+      "Grease interceptor cleaning and replacement",
+      "Commercial toilet, faucet, and urinal installs",
+      "Backflow preventer certified yearly testing",
+      "Multi-story water pressure boosters",
+      "Drain grid and sand trap remediation"
+    ],
+    "pricingNote": "Flexible commercial maintenance contracts and customized quotes are structured around corporate invoice schedules."
+  }
+]

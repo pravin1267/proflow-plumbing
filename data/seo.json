@@ -1,0 +1,74 @@
+{
+  "index.html": {
+    "title": "ProFlow Plumbing | Top Licensed Plumbers & Emergency Repair",
+    "description": "Professional 24/7 plumbing services from ProFlow. Licensed experts for drain cleaning, water heaters, leak repair & trenchless sewer relining.",
+    "ogTitle": "ProFlow Plumbing | Professional Emergency & Maintenance Service",
+    "ogDescription": "Reliable, transparently priced local plumbers. Available 24/7 for emergency dispatch and scheduled maintenance.",
+    "ogImage": "assets/images/logo/logo.svg",
+    "ogUrl": "https://www.proflowplumbing.com/index.html"
+  },
+  "about.html": {
+    "title": "About ProFlow Plumbing | Our Story, Licenses & Team",
+    "description": "Meet Metroville's trusted plumbing specialists. 15+ years of certified experience, upfront pricing, clean workmanship, and lifetime warranties.",
+    "ogTitle": "About ProFlow Plumbing | 15+ Years of Certified Plumbing",
+    "ogDescription": "Discover our company culture, meet the local team, and check our residential & commercial plumbing certifications.",
+    "ogImage": "assets/images/logo/logo.svg",
+    "ogUrl": "https://www.proflowplumbing.com/about.html"
+  },
+  "services.html": {
+    "title": "Our Plumbing Services | Residential & Commercial Experts",
+    "description": "Browse professional plumbing repair, installation, and inspection services. 24/7 dispatch for drains, repiping, heaters, and leaks.",
+    "ogTitle": "Professional Plumbing Services | ProFlow Plumbing",
+    "ogDescription": "Explore our flat-rate services. Certified quality solutions for drains, sewer relining, heaters, leaks, and commercial systems.",
+    "ogImage": "assets/images/logo/logo.svg",
+    "ogUrl": "https://www.proflowplumbing.com/services.html"
+  },
+  "service-detail.html": {
+    "title": "Plumbing Service Detail | ProFlow Plumbing",
+    "description": "Learn about our specialized local plumbing capabilities. Structured specifications, included tasks list, and transparent rates.",
+    "ogTitle": "Plumbing Service Detail | ProFlow Plumbing",
+    "ogDescription": "Full technical breakdown, upfront cost structures, warranties, and task schedules for this plumbing solution.",
+    "ogImage": "assets/images/logo/logo.svg",
+    "ogUrl": "https://www.proflowplumbing.com/service-detail.html"
+  },
+  "gallery.html": {
+    "title": "Past Projects Gallery | ProFlow Plumbing Portfolio",
+    "description": "Browse pictures of our professional plumbing projects, copper repipes, bathroom remodels, and commercial filtration setups in Metroville.",
+    "ogTitle": "ProFlow Plumbing Work Portfolio & Project Gallery",
+    "ogDescription": "Explore real pictures showing our craftsmanship. Filter projects by category: kitchen, bathroom, copper pipe lines, commercial.",
+    "ogImage": "assets/images/logo/logo.svg",
+    "ogUrl": "https://www.proflowplumbing.com/gallery.html"
+  },
+  "testimonials.html": {
+    "title": "Customer Reviews & Testimonials | ProFlow Plumbing",
+    "description": "Read verified five-star plumber reviews from home and business owners in Metroville. Experience our customer-first service guarantee.",
+    "ogTitle": "ProFlow Plumbing Testimonials | What Our Clients Say",
+    "ogDescription": "Verified local reviews highlighting our rapid response speeds, clean technicians, and upfront transparent flat-rates.",
+    "ogImage": "assets/images/logo/logo.svg",
+    "ogUrl": "https://www.proflowplumbing.com/testimonials.html"
+  },
+  "faq.html": {
+    "title": "Frequently Asked Plumbing Questions | ProFlow Plumbing FAQ",
+    "description": "Find expert answers on emergency shutdowns, flat-rate pricing structures, licenses, warranties, and trenchless sewer pipe relining.",
+    "ogTitle": "ProFlow Plumbing FAQ | Expert Plumbing Advice",
+    "ogDescription": "Get quick clarifications about clogged drains, slab leaks, repair timelines, water heaters, and our guarantee terms.",
+    "ogImage": "assets/images/logo/logo.svg",
+    "ogUrl": "https://www.proflowplumbing.com/faq.html"
+  },
+  "contact.html": {
+    "title": "Contact ProFlow Plumbing | Book Plumber & Free Quote",
+    "description": "Schedule plumbing repairs or request a free quote. Phone lines, dispatch maps, working hours, and online contact support form.",
+    "ogTitle": "Contact ProFlow Plumbing | Schedule Plumber Online",
+    "ogDescription": "Book licensed technicians. Call us at (800) 555-0199 or submit our form for leak repairs, drain snaking, or water heater service.",
+    "ogImage": "assets/images/logo/logo.svg",
+    "ogUrl": "https://www.proflowplumbing.com/contact.html"
+  },
+  "404.html": {
+    "title": "Page Not Found | ProFlow Plumbing",
+    "description": "The plumbing page you are looking for does not exist. Visit our main categories or call us for help.",
+    "ogTitle": "Page Not Found | ProFlow Plumbing",
+    "ogDescription": "Page not found, navigate back to our home hub.",
+    "ogImage": "assets/images/logo/logo.svg",
+    "ogUrl": "https://www.proflowplumbing.com/404.html"
+  }
+}

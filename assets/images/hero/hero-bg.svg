@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="hero-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A192F" />
+      <stop offset="50%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#1E1E38" />
+    </linearGradient>
+    <linearGradient id="flow-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#hero-grad)"/>
+  <!-- Decorative Grid & Pipelines -->
+  <g stroke="#ffffff" stroke-opacity="0.03" stroke-width="1">
+    <path d="M 0 100 L 1600 100 M 0 200 L 1600 200 M 0 300 L 1600 300 M 0 400 L 1600 400 M 0 500 L 1600 500 M 0 600 L 1600 600 M 0 700 L 1600 700 M 0 800 L 1600 800"/>
+    <path d="M 200 0 L 200 900 M 400 0 L 400 900 M 600 0 L 600 900 M 800 0 L 800 900 M 1000 0 L 1000 900 M 1200 0 L 1200 900 M 1400 0 L 1400 900"/>
+  </g>
+  <!-- Stylized Pipes/Flow lines -->
+  <path d="M -100 450 Q 400 300 800 600 T 1700 350" fill="none" stroke="url(#flow-line)" stroke-width="12" stroke-linecap="round"/>
+  <path d="M -100 200 Q 500 550 900 250 T 1700 700" fill="none" stroke="url(#flow-line)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M -100 700 Q 300 800 800 400 T 1700 500" fill="none" stroke="url(#flow-line)" stroke-width="8" stroke-dasharray="20 10" stroke-linecap="round"/>
+  <!-- Glowing bubbles/droplets -->
+  <circle cx="400" cy="390" r="4" fill="#0EA5E9" opacity="0.6"/>
+  <circle cx="800" cy="600" r="6" fill="#38BDF8" opacity="0.4"/>
+  <circle cx="1200" cy="450" r="3" fill="#0EA5E9" opacity="0.5"/>
+</svg>

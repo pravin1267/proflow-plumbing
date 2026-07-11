@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <rect width="600" height="400" fill="#0F172A"/>
+  <!-- Pipe networks running behind -->
+  <path d="M 50 150 L 550 150 M 50 280 L 550 280" fill="none" stroke="#334155" stroke-width="8"/>
+  <!-- Filtration cylinders -->
+  <rect x="150" y="80" width="60" height="240" rx="8" fill="#F1F5F9" stroke="#64748B" stroke-width="4"/>
+  <rect x="270" y="80" width="60" height="240" rx="8" fill="#F1F5F9" stroke="#64748B" stroke-width="4"/>
+  <rect x="390" y="80" width="60" height="240" rx="8" fill="#F1F5F9" stroke="#64748B" stroke-width="4"/>
+  <!-- Gauges -->
+  <circle cx="180" cy="120" r="14" fill="#FFFFFF" stroke="#0F172A" stroke-width="3"/>
+  <line x1="180" y1="120" x2="188" y2="112" stroke="#EF4444" stroke-width="2"/>
+  <circle cx="300" cy="120" r="14" fill="#FFFFFF" stroke="#0F172A" stroke-width="3"/>
+  <line x1="300" y1="120" x2="294" y2="110" stroke="#EF4444" stroke-width="2"/>
+  <circle cx="420" cy="120" r="14" fill="#FFFFFF" stroke="#0F172A" stroke-width="3"/>
+  <line x1="420" y1="120" x2="428" y2="120" stroke="#EF4444" stroke-width="2"/>
+  <!-- Pipe connections -->
+  <path d="M 180 150 L 180 280 M 300 150 L 300 280 M 420 150 L 420 280" stroke="#0EA5E9" stroke-width="6"/>
+  <text x="20" y="380" font-family="'Inter', sans-serif" font-weight="700" font-size="14" fill="#F1F5F9">PROJECT #2119 - COMMERCIAL FILTRATION ARRAY</text>
+</svg>

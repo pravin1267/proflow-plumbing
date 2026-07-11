@@ -1,0 +1,9 @@
+[
+  { "label": "Home", "href": "index.html" },
+  { "label": "About Us", "href": "about.html" },
+  { "label": "Services", "href": "services.html" },
+  { "label": "Gallery", "href": "gallery.html" },
+  { "label": "Testimonials", "href": "testimonials.html" },
+  { "label": "FAQ", "href": "faq.html" },
+  { "label": "Contact", "href": "contact.html" }
+]

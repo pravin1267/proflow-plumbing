@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <rect width="100" height="100" rx="16" fill="#ECFDF5"/>
+  <!-- Commercial Skyscraper Shape -->
+  <rect x="25" y="20" width="22" height="60" rx="3" fill="#D1FAE5" stroke="#059669" stroke-width="3"/>
+  <rect x="52" y="38" width="22" height="42" rx="3" fill="#D1FAE5" stroke="#059669" stroke-width="3"/>
+  <!-- Window items -->
+  <line x1="32" y1="30" x2="40" y2="30" stroke="#059669" stroke-width="2"/>
+  <line x1="32" y1="42" x2="40" y2="42" stroke="#059669" stroke-width="2"/>
+  <line x1="32" y1="54" x2="40" y2="54" stroke="#059669" stroke-width="2"/>
+  <line x1="59" y1="48" x2="67" y2="48" stroke="#059669" stroke-width="2"/>
+  <line x1="59" y1="60" x2="67" y2="60" stroke="#059669" stroke-width="2"/>
+  <!-- Pipe connections -->
+  <path d="M 12 70 L 25 70 C 35 70, 48 78, 52 70 L 88 70" fill="none" stroke="#0EA5E9" stroke-width="4" stroke-linecap="round"/>
+</svg>

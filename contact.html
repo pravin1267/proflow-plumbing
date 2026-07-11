@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Schedule plumbing repairs or request a free quote. Phone lines, dispatch maps, working hours, and online contact support form.">
+  <title>Contact ProFlow Plumbing | Book Plumber & Free Quote</title>
+  <link rel="canonical" href="https://www.proflowplumbing.com/contact.html">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon/favicon.svg">
+  
+  <!-- Global Shared CSS -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  
+  <!-- Page Specific CSS -->
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/contact.css">
+  
+  <!-- Open Graph & Social Cards -->
+  <meta property="og:title" content="Contact ProFlow Plumbing | Schedule Plumber Online">
+  <meta property="og:description" content="Book licensed technicians. Call us at (800) 555-0199 or submit our form for leak repairs, drain snaking, or water heater service.">
+  <meta property="og:image" content="assets/images/logo/logo.svg">
+  <meta property="og:url" content="https://www.proflowplumbing.com/contact.html">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  
+  <!-- LocalBusiness/Plumber Schema -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Plumber",
+      "name": "ProFlow Plumbing",
+      "image": "https://www.proflowplumbing.com/assets/images/logo/logo.svg",
+      "@id": "https://www.proflowplumbing.com/#plumber",
+      "url": "https://www.proflowplumbing.com/contact.html",
+      "telephone": "+18005550199",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1428 Riverbend Dr, Suite 100",
+        "addressLocality": "Metroville",
+        "addressRegion": "CA",
+        "postalCode": "90210",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 34.0522,
+        "longitude": -118.2437
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "07:00",
+          "closes": "19:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Saturday"],
+          "opens": "08:00",
+          "closes": "16:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Sunday"],
+          "opens": "00:00",
+          "closes": "23:59"
+        }
+      ]
+    }
+  </script>
+  
+  <!-- Global Scripts -->
+  <script src="js/utils.js" defer></script>
+  <script src="js/data-loader.js" defer></script>
+  <script src="js/render-header.js" defer></script>
+  <script src="js/render-footer.js" defer></script>
+  <script src="js/contact-form.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <!-- Reusable Header -->
+  <header id="site-header"></header>
+
+  <main>
+    <!-- Subpage Hero Header Section -->
+    <section class="subpage-hero">
+      <div class="container" data-animate="fade-in-up">
+        <h1>Connect With ProFlow</h1>
+        <div class="breadcrumbs">
+          <a href="index.html">Home</a> <span>/</span> Contact
+        </div>
+      </div>
+    </section>
+
+    <!-- Main contact wrapper grid -->
+    <section class="section-padding" style="background-color: var(--color-bg-white);">
+      <div class="container contact-grid">
+        
+        <!-- Left Column: Details + Map -->
+        <div class="contact-info-wrap" data-animate="fade-in-left">
+          <h2 style="font-size: var(--font-size-2xl); margin-bottom: var(--space-6);">Office &amp; Dispatch Details</h2>
+          
+          <div class="contact-info-list">
+            <!-- Populated dynamically via JS -->
+            <div id="contact-address" class="contact-detail-card">
+              <div class="skeleton" style="width:44px; height:44px; border-radius:50%;"></div>
+              <div style="flex-grow:1; margin-left:12px;"><div class="skeleton" style="height:15px; margin-bottom:8px; width:40%;"></div><div class="skeleton" style="height:35px; width:90%;"></div></div>
+            </div>
+            
+            <div id="contact-phone" class="contact-detail-card">
+              <div class="skeleton" style="width:44px; height:44px; border-radius:50%;"></div>
+              <div style="flex-grow:1; margin-left:12px;"><div class="skeleton" style="height:15px; margin-bottom:8px; width:40%;"></div><div class="skeleton" style="height:35px; width:90%;"></div></div>
+            </div>
+            
+            <div id="contact-hours" class="contact-detail-card">
+              <div class="skeleton" style="width:44px; height:44px; border-radius:50%;"></div>
+              <div style="flex-grow:1; margin-left:12px;"><div class="skeleton" style="height:15px; margin-bottom:8px; width:40%;"></div><div class="skeleton" style="height:35px; width:90%;"></div></div>
+            </div>
+          </div>
+          
+          <!-- Animated Map Placeholder -->
+          <div class="map-iframe-container">
+            <div class="map-placeholder-bg">
+              <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <h3>Metroville HQ Service Radius</h3>
+              <p>Coordinates: Lat 34.0522, Long -118.2437 (Dispatched within 25 miles)</p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Right Column: Booking form -->
+        <div class="contact-form-wrap" data-animate="fade-in-right">
+          <h2 style="font-size: var(--font-size-2xl); margin-bottom: var(--space-6);">Schedule Plumbing Appt</h2>
+          
+          <!-- Success feedback banner -->
+          <div id="form-success-alert" class="form-success-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+              <polyline points="22 4 12 14.01 9 11.01"></polyline>
+            </svg>
+            <h3>Service Request Logged!</h3>
+            <p>Thank you, <strong class="success-client-name"></strong>. One of our dispatch care officers will contact you at your provided number shortly to finalize your scheduled window.</p>
+          </div>
+          
+          <form id="booking-form" class="card" novalidate>
+            <div class="form-group">
+              <label for="contact-name" class="form-label">Full Name *</label>
+              <input type="text" id="contact-name" class="form-input" placeholder="e.g. Jane Doe" required>
+              <span class="form-error-msg">Please provide a valid full name.</span>
+            </div>
+            
+            <div class="grid grid-2" style="gap: var(--space-4);">
+              <div class="form-group">
+                <label for="contact-email" class="form-label">Email Address *</label>
+                <input type="email" id="contact-email" class="form-input" placeholder="jane@example.com" required>
+                <span class="form-error-msg">Please enter a valid email address.</span>
+              </div>
+              <div class="form-group">
+                <label for="contact-phone-input" class="form-label">Phone Number *</label>
+                <input type="tel" id="contact-phone-input" class="form-input" placeholder="(555) 000-0000" required>
+                <span class="form-error-msg">Enter a valid 10-digit phone number.</span>
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label for="contact-service" class="form-label">Plumbing Issue *</label>
+              <select id="contact-service" class="form-select" required>
+                <option value="">-- Loading Services --</option>
+              </select>
+              <span class="form-error-msg">Please pick a service option.</span>
+            </div>
+            
+            <div class="form-group">
+              <label for="contact-message" class="form-label">Message Details *</label>
+              <textarea id="contact-message" class="form-textarea" rows="4" placeholder="Describe the leak, clog, or install setup need..." required></textarea>
+              <span class="form-error-msg">Please specify your issue in at least 5 characters.</span>
+            </div>
+            
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Booking Request</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Reusable Footer -->
+  <footer id="site-footer"></footer>
+
+</body>
+</html>

@@ -1,0 +1,27 @@
+[
+  {
+    "category": "emergency",
+    "question": "What is considered a plumbing emergency?",
+    "answer": "A plumbing emergency is any situation that threatens property damage, safety, or basic hygiene. Examples include burst pipes spraying water, single or multiple backed-up sewer lines, major hot water leaks in high-voltage areas, or completely blocked toilets when it is the only one available in the building."
+  },
+  {
+    "category": "pricing",
+    "question": "Do you charge extra for after-hours or weekend service?",
+    "answer": "We offer standard pricing during regular business hours (Monday-Friday, 7 AM - 7 PM). Urgent repairs scheduled late at night, on weekends, or major holidays involve dispatch fee adjustments which are always agreed upon with the customer before we send a technician."
+  },
+  {
+    "category": "general",
+    "question": "Are your plumbing technicians licensed and background-checked?",
+    "answer": "Yes, standard safety is our priority. Every technician on the ProFlow crew holds full California state licensing, is bonded and heavily insured up to $2,000,000, and has passed third-party background verification."
+  },
+  {
+    "category": "pipes",
+    "question": "How long does a typical repiping project take?",
+    "answer": "Small leak repipes can be resolved in a few hours. Complete whole-house swaps (replacing all galvanized pipes with copper or flexible PEX lines) usually take 3 to 5 business days, but we coordinate so you still have water access in key areas during the evenings."
+  },
+  {
+    "category": "general",
+    "question": "What is trenchless sewer relining?",
+    "answer": "Trenchless sewer relining is an innovative method to rebuild broken underground sewer lines without digging up your landscape. We clean the old pipe, insert an epoxy-saturated fabric sleeve, inflate it, and cure it. The result is a seamless, strong, root-proof pipe inside the original conduit."
+  }
+]

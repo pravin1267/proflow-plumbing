@@ -1,0 +1,131 @@
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-8);
+}
+
+.contact-info-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  margin-bottom: var(--space-8);
+}
+
+.contact-detail-card {
+  display: flex;
+  gap: var(--space-4);
+  background: var(--color-bg-white);
+  padding: var(--space-5);
+  border-radius: var(--border-radius-md);
+  border: 1px solid var(--color-border);
+}
+
+.contact-detail-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: rgba(14, 165, 233, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+.contact-detail-icon svg {
+  width: 20px;
+  height: 20px;
+  stroke: currentColor;
+}
+
+.contact-detail-content strong {
+  display: block;
+  font-family: var(--font-family-heading);
+  font-size: var(--font-size-base);
+  margin-bottom: var(--space-1);
+}
+
+.contact-detail-content span, .contact-detail-content p {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  white-space: pre-line;
+}
+
+/* Map Placeholder block */
+.map-iframe-container {
+  height: 320px;
+  border-radius: var(--border-radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--color-border);
+  position: relative;
+  background-color: var(--color-bg-white);
+}
+
+.map-placeholder-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #F1F5F9 0%, #E2E8F0 100%);
+  text-align: center;
+  padding: var(--space-6);
+  z-index: 1;
+}
+
+.map-placeholder-bg svg {
+  color: var(--color-accent);
+  margin-bottom: var(--space-3);
+  animation: map-bob 2s infinite ease-in-out alternate;
+}
+
+@keyframes map-bob {
+  0% { transform: translateY(-4px); }
+  100% { transform: translateY(4px); }
+}
+
+.map-placeholder-bg h3 {
+  font-size: var(--font-size-lg);
+  margin-bottom: var(--space-1);
+}
+
+.map-placeholder-bg p {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+}
+
+/* Contact form state feedbacks */
+.form-success-box {
+  display: none;
+  background-color: #F0FDF4;
+  border: 1px solid #BBF7D0;
+  color: #166534;
+  padding: var(--space-6);
+  border-radius: var(--border-radius-lg);
+  text-align: center;
+  margin-bottom: var(--space-6);
+  animation: fade-in-up 0.5s ease;
+}
+
+.form-success-box svg {
+  color: var(--color-success);
+  margin: 0 auto var(--space-3) auto;
+  width: 48px;
+  height: 48px;
+}
+
+.form-success-box h3 {
+  color: #166534;
+  margin-bottom: var(--space-2);
+}
+
+@media (min-width: 1024px) {
+  .contact-grid {
+    grid-template-columns: 0.9fr 1.1fr;
+  }
+}

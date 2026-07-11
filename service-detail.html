@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about our specialized local plumbing capabilities. Structured specifications, included tasks list, and transparent rates.">
+  <title>Plumbing Service Detail | ProFlow Plumbing</title>
+  <link rel="canonical" href="https://www.proflowplumbing.com/service-detail.html">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon/favicon.svg">
+  
+  <!-- Global Shared CSS -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  
+  <!-- Page Specific CSS -->
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/services.css">
+  
+  <!-- Open Graph & Social Cards -->
+  <meta property="og:title" content="Plumbing Service Detail | ProFlow Plumbing">
+  <meta property="og:description" content="Full technical breakdown, upfront cost structures, warranties, and task schedules for this plumbing solution.">
+  <meta property="og:image" content="assets/images/logo/logo.svg">
+  <meta property="og:url" content="https://www.proflowplumbing.com/service-detail.html">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  
+  <!-- Global Scripts -->
+  <script src="js/utils.js" defer></script>
+  <script src="js/data-loader.js" defer></script>
+  <script src="js/render-header.js" defer></script>
+  <script src="js/render-footer.js" defer></script>
+  <script src="js/render-services.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <!-- Reusable Header -->
+  <header id="site-header"></header>
+
+  <main>
+    <!-- Subpage Hero Header Section -->
+    <section class="subpage-hero">
+      <div class="container" data-animate="fade-in-up">
+        <h1 id="detail-hero-title">Service Details</h1>
+        <div class="breadcrumbs">
+          <a href="index.html">Home</a> <span>/</span> <a href="services.html">Services</a> <span>/</span> <span id="detail-breadcrumb-active">Loading...</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 
+      DYNAMIC SINGLE-TEMPLATE PATTERN EXPLANATION:
+      This is a reusable shell page. When users nav here (e.g. service-detail.html?id=leak-repair),
+      the render-services.js execution script unpackages the URL parameters, matches the ID to an 
+      element in services.json, and maps titles, checkmarks, related items, images, and schema tags.
+    -->
+    <section class="section-padding" style="background-color: var(--color-bg-white);">
+      <div id="service-detail-container" class="container">
+        <!-- Skeleton block loader showing before javascript hooks injection -->
+        <div class="detail-grid">
+          <div class="skeleton" style="height: 380px; border-radius: var(--border-radius-lg);"></div>
+          <div class="detail-info">
+            <div class="skeleton" style="height: 40px; margin-bottom: 20px; width:70%;"></div>
+            <div class="skeleton" style="height: 100px; margin-bottom: 20px;"></div>
+            <div class="skeleton" style="height: 120px;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="container section-padding">
+      <div class="cta-banner" data-animate="fade-in-up">
+        <h2>Schedule Your Inspection Today</h2>
+        <p>Book online or speak to a licensing technician. Upfront quotes, zero obligations, premium warranties.</p>
+        <div class="cta-group">
+          <a class="btn btn-emergency" href="tel:18005550190">Call Dispatch: (800) 555-0190</a>
+          <a class="btn btn-secondary" href="contact.html" style="background:var(--color-bg-white); border:none; color:var(--color-primary);">Book Appointment Online</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Reusable Footer -->
+  <footer id="site-footer"></footer>
+
+  <!-- Adjust breadcrumb dynamically as fallback -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const activeText = document.getElementById('detail-breadcrumb-active');
+      const heroText = document.getElementById('detail-hero-title');
+      const sId = getUrlParam('id');
+      if (sId && activeText && heroText) {
+        // Clean display label
+        const titleCase = sId.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
+        activeText.innerText = titleCase;
+        heroText.innerText = titleCase;
+      }
+    });
+  </script>
+</body>
+</html>

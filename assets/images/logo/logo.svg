@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 60" width="260" height="60">
+  <defs>
+    <linearGradient id="logo-drop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9" />
+      <stop offset="100%" stop-color="#1E3A8A" />
+    </linearGradient>
+  </defs>
+  <!-- Piping Concept -->
+  <path d="M 25 40 L 45 40 A 10 10 0 0 0 55 30 L 55 20 A 10 10 0 0 0 45 10 L 25 10" fill="none" stroke="#64748B" stroke-width="6" stroke-linecap="round"/>
+  <!-- Droplet overlap -->
+  <path d="M 35 15 C 35 10, 42 3, 42 3 C 42 3, 49 10, 49 15 C 49 22, 35 22, 35 15 Z" fill="url(#logo-drop)"/>
+  <!-- Text -->
+  <text x="75" y="32" font-family="'Outfit', 'Inter', sans-serif" font-weight="800" font-size="22" fill="#0F172A">Pro<tspan fill="#0EA5E9">Flow</tspan></text>
+  <text x="75" y="47" font-family="'Inter', sans-serif" font-weight="600" font-size="10" fill="#64748B" letter-spacing="2">PLUMBING SERVICES</text>
+</svg>

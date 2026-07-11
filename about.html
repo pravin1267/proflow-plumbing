@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Meet Metroville's trusted plumbing specialists. 15+ years of certified experience, upfront pricing, clean workmanship, and lifetime warranties.">
+  <title>About ProFlow Plumbing | Our Story, Licenses & Team</title>
+  <link rel="canonical" href="https://www.proflowplumbing.com/about.html">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon/favicon.svg">
+  
+  <!-- Global Shared CSS -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  
+  <!-- Page Specific CSS -->
+  <link rel="stylesheet" href="css/hero.css">
+  
+  <!-- Open Graph & Social Cards -->
+  <meta property="og:title" content="About ProFlow Plumbing | 15+ Years of Certified Plumbing">
+  <meta property="og:description" content="Discover our company culture, meet the local team, and check our residential & commercial plumbing certifications.">
+  <meta property="og:image" content="assets/images/logo/logo.svg">
+  <meta property="og:url" content="https://www.proflowplumbing.com/about.html">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  
+  <!-- Global Scripts -->
+  <script src="js/utils.js" defer></script>
+  <script src="js/data-loader.js" defer></script>
+  <script src="js/render-header.js" defer></script>
+  <script src="js/render-footer.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <!-- Reusable Header -->
+  <header id="site-header"></header>
+
+  <main>
+    <!-- Subpage Hero Header Section -->
+    <section class="subpage-hero">
+      <div class="container" data-animate="fade-in-up">
+        <h1>About ProFlow Plumbing</h1>
+        <div class="breadcrumbs">
+          <a href="index.html">Home</a> <span>/</span> About Us
+        </div>
+      </div>
+    </section>
+
+    <!-- Company Story Section -->
+    <section class="section-padding" style="background-color: var(--color-bg-white);">
+      <div class="container grid grid-2" style="align-items: center; gap: var(--space-12);">
+        <div data-animate="fade-in-left">
+          <span class="section-subtitle" style="color:var(--color-accent); font-weight:700; text-transform:uppercase;">Our Origins</span>
+          <h2 style="font-size: var(--font-size-3xl); margin-top: var(--space-2); margin-bottom: var(--space-5);">Guaranteed Quality In Every Pipe Alignment</h2>
+          <p id="about-story-p" style="color: var(--color-text-muted); line-height: 1.7; margin-bottom: var(--space-4);">
+            <!-- Loaded dynamically from company.json (aboutLong) -->
+            Loading our company story from configuration files...
+          </p>
+        </div>
+        
+        <div data-animate="fade-in-right">
+          <!-- Big stylized brand frame -->
+          <div style="background-color: var(--color-primary); color: white; padding: var(--space-10); border-radius: var(--border-radius-lg); box-shadow: var(--shadow-lg);">
+            <h3 style="color: white; font-size: var(--font-size-2xl); margin-bottom: var(--space-6);">ProFlow Standard Accreditations:</h3>
+            <ul style="display:flex; flex-direction:column; gap:16px;">
+              <li style="display:flex; align-items:center; gap:12px;">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="var(--color-accent)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>State Licensed C-36 Plumbing Contractor</span>
+              </li>
+              <li style="display:flex; align-items:center; gap:12px;">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="var(--color-accent)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>$2,000,000 Liability General Insurance Cover</span>
+              </li>
+              <li style="display:flex; align-items:center; gap:12px;">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="var(--color-accent)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>OSHA Certified Safety Compliance Officers</span>
+              </li>
+              <li style="display:flex; align-items:center; gap:12px;">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="var(--color-accent)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Approved Member of local Commerce unions</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Values Section -->
+    <section class="section-padding" style="background-color: var(--color-bg-light);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Our Foundations</span>
+          <h2 class="section-title">Values That Drive Us Daily</h2>
+          <p class="section-description">Our plumbers operate on unified codes of professional conduct to keep you comfortable.</p>
+        </div>
+        
+        <!-- Dynamic Values Grid target -->
+        <div id="about-values-grid" class="grid grid-3">
+          <div class="card skeleton" style="height: 180px;"></div>
+          <div class="card skeleton" style="height: 180px;"></div>
+          <div class="card skeleton" style="height: 180px;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team section -->
+    <section class="section-padding" style="background-color: var(--color-bg-white);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Expert Techs</span>
+          <h2 class="section-title">Meet Our Professional Specialists</h2>
+          <p class="section-description">Every ProFlow crew member undergoes background screening and monthly skill tests before going in the field.</p>
+        </div>
+        
+        <!-- Dynamic Team Grid target -->
+        <div id="about-team-grid" class="grid grid-3">
+          <div class="card skeleton" style="height: 250px;"></div>
+          <div class="card skeleton" style="height: 250px;"></div>
+          <div class="card skeleton" style="height: 250px;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="container section-padding">
+      <div class="cta-banner" data-animate="fade-in-up">
+        <h2>Expect Clean Workmanship?</h2>
+        <p>Give us a call today to hire licensed local plumbers who respect your home &amp; time.</p>
+        <div class="cta-group">
+          <a class="btn btn-emergency" href="tel:18005550190">Get Immediate Help</a>
+          <a class="btn btn-secondary" href="contact.html" style="background:var(--color-bg-white); border:none; color:var(--color-primary);">Book Online Consultation</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Reusable Footer -->
+  <footer id="site-footer"></footer>
+
+</body>
+</html>

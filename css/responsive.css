@@ -1,0 +1,28 @@
+/* Extra Mobile & Tablet Breakpoint Overrides */
+@media (max-width: 480px) {
+  :root {
+    --space-16: 2.5rem;
+    --space-20: 3rem;
+    --space-24: 3.5rem;
+  }
+  
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+  
+  .cta-group {
+    flex-direction: column;
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .desktop-nav, .header-actions {
+    display: none !important;
+  }
+  
+  .hamburger-btn {
+    display: flex !important;
+  }
+}

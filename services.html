@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse professional plumbing repair, installation, and inspection services. 24/7 dispatch for drains, repiping, heaters, and leaks.">
+  <title>Our Plumbing Services | Residential & Commercial Experts</title>
+  <link rel="canonical" href="https://www.proflowplumbing.com/services.html">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon/favicon.svg">
+  
+  <!-- Global Shared CSS -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  
+  <!-- Page Specific CSS -->
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/services.css">
+  
+  <!-- Open Graph & Social Cards -->
+  <meta property="og:title" content="Professional Plumbing Services | ProFlow Plumbing">
+  <meta property="og:description" content="Explore our flat-rate services. Certified quality solutions for drains, sewer relining, heaters, leaks, and commercial systems.">
+  <meta property="og:image" content="assets/images/logo/logo.svg">
+  <meta property="og:url" content="https://www.proflowplumbing.com/services.html">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  
+  <!-- Global Scripts -->
+  <script src="js/utils.js" defer></script>
+  <script src="js/data-loader.js" defer></script>
+  <script src="js/render-header.js" defer></script>
+  <script src="js/render-footer.js" defer></script>
+  <script src="js/render-services.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <!-- Reusable Header -->
+  <header id="site-header"></header>
+
+  <main>
+    <!-- Subpage Hero Header Section -->
+    <section class="subpage-hero">
+      <div class="container" data-animate="fade-in-up">
+        <h1>Professional Plumbing Solutions</h1>
+        <div class="breadcrumbs">
+          <a href="index.html">Home</a> <span>/</span> Services
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Grid List & Search Filters -->
+    <section class="section-padding" style="background-color: var(--color-bg-white);">
+      <div class="container">
+        
+        <!-- Search filter block -->
+        <div class="search-filter-wrap" data-animate="fade-in-up">
+          <h2 style="font-size: var(--font-size-2xl);">Explore Our Specialties</h2>
+          
+          <div class="search-input-box">
+            <svg class="search-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="text" id="services-search" placeholder="Search (e.g., drain, leak, repiping, repair)..." aria-label="Search Plumbing Services">
+          </div>
+        </div>
+        
+        <!-- Dynamic Target grid loader with skeleton wrappers -->
+        <div id="services-grid" class="grid grid-3">
+          <div class="card service-card skeleton" style="height: 250px;"></div>
+          <div class="card service-card skeleton" style="height: 250px;"></div>
+          <div class="card service-card skeleton" style="height: 250px;"></div>
+          <div class="card service-card skeleton" style="height: 250px;"></div>
+          <div class="card service-card skeleton" style="height: 250px;"></div>
+          <div class="card service-card skeleton" style="height: 250px;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="container section-padding">
+      <div class="cta-banner" data-animate="fade-in-up">
+        <h2>Unsure Which Plumber Solution You Need?</h2>
+        <p>Give us a call and describe your issues. Our care agents will identify the issue and quote standard dispatch rates immediately.</p>
+        <div class="cta-group">
+          <a class="btn btn-emergency" href="tel:18005550190">Speak to Plumber Specialist</a>
+          <a class="btn btn-secondary" href="contact.html" style="background:var(--color-bg-white); border:none; color:var(--color-primary);">Book Online Consultation</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Reusable Footer -->
+  <footer id="site-footer"></footer>
+
+</body>
+</html>

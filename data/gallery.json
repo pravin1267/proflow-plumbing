@@ -1,0 +1,44 @@
+[
+  {
+    "id": "gallery-1",
+    "image": "assets/images/gallery/gallery-1.svg",
+    "alt": "Modern Bathroom Remodel and Fixture Fitting",
+    "category": "bathroom",
+    "caption": "Full master bathroom remodel featuring high-efficiency dual piping system and premium matte black hardware imports."
+  },
+  {
+    "id": "gallery-2",
+    "image": "assets/images/gallery/gallery-2.svg",
+    "alt": "Commercial Water Filtration Installation",
+    "category": "commercial",
+    "caption": "Multi-stage industrial filtration layout completed for Metroville Business Complex offices to supply clean drinking fountains."
+  },
+  {
+    "id": "gallery-3",
+    "image": "assets/images/gallery/gallery-3.svg",
+    "alt": "Copper Pipe Repiping Project",
+    "category": "pipe-repair",
+    "caption": "Replacement of damaged galvanized plumbing lanes with sturdy, long-life L-grade copper pipe manifolds."
+  },
+  {
+    "id": "gallery-4",
+    "image": "assets/images/gallery/gallery-4.svg",
+    "alt": "High-Efficiency Tankless Water Heater Setup",
+    "category": "water-heater",
+    "caption": "Dual-unit tankless installation optimized with water softeners for high-volume residential usage profiles."
+  },
+  {
+    "id": "gallery-5",
+    "image": "assets/images/gallery/gallery-5.svg",
+    "alt": "Luxury Kitchen Faucet & Sink Fitting",
+    "category": "kitchen",
+    "caption": "Gourmet sink layout with touchless smart faucets, garbage disposal lines, and built-in hot water dispenser links."
+  },
+  {
+    "id": "gallery-6",
+    "image": "assets/images/gallery/gallery-6.svg",
+    "alt": "Commercial Sewer Line Trenchless Repair",
+    "category": "commercial",
+    "caption": "Seamless epoxy-sleeve installation restores flow capacity for a bustling retail shopping plaza sewer main."
+  }
+]

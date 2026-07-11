@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Robert Chen",
+    "location": "Metroville Heights",
+    "rating": 5,
+    "text": "My water heater started leaking at 11 PM on a Friday. I called ProFlow and Marcus was at my house within 30 minutes. He secured the leak and replaced the entire pressure relief line quickly. Exceptional emergency service and very fair pricing!",
+    "image": "assets/images/testimonials/avatar-1.svg"
+  },
+  {
+    "name": "Linda Hargrove",
+    "location": "Riverbend District",
+    "rating": 5,
+    "text": "We needed a complete pipe swap for our older 1950s house. Sarah explained the trenchless lining options clearly, and the crew did the whole job without tearing up our garden! Our water pressure is perfect now. Highly recommend ProFlow.",
+    "image": "assets/images/testimonials/avatar-2.svg"
+  },
+  {
+    "name": "Thomas Miller",
+    "location": "Oakwood Business Park",
+    "rating": 5,
+    "text": "Outstanding commercial support. We run a large restaurant and had a grease trap backup. ProFlow cleaned it up in the middle of our off-peak hours so we suffered zero business interruptions. Super professional operations.",
+    "image": "assets/images/testimonials/avatar-3.svg"
+  }
+]

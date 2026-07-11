@@ -1,0 +1,5 @@
+# robots.txt for ProFlow Plumbing
+User-agent: *
+Allow: /
+
+Sitemap: https://www.proflowplumbing.com/sitemap.xml

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse pictures of our professional plumbing projects, copper repipes, bathroom remodels, and commercial filtration setups in Metroville.">
+  <title>Past Projects Gallery | ProFlow Plumbing Portfolio</title>
+  <link rel="canonical" href="https://www.proflowplumbing.com/gallery.html">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon/favicon.svg">
+  
+  <!-- Global Shared CSS -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  
+  <!-- Page Specific CSS -->
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/gallery.css">
+  
+  <!-- Open Graph & Social Cards -->
+  <meta property="og:title" content="ProFlow Plumbing Work Portfolio & Project Gallery">
+  <meta property="og:description" content="Explore real pictures showing our craftsmanship. Filter projects by category: kitchen, bathroom, copper pipe lines, commercial.">
+  <meta property="og:image" content="assets/images/logo/logo.svg">
+  <meta property="og:url" content="https://www.proflowplumbing.com/gallery.html">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  
+  <!-- Global Scripts -->
+  <script src="js/utils.js" defer></script>
+  <script src="js/data-loader.js" defer></script>
+  <script src="js/render-header.js" defer></script>
+  <script src="js/render-footer.js" defer></script>
+  <script src="js/render-gallery.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <!-- Reusable Header -->
+  <header id="site-header"></header>
+
+  <main>
+    <!-- Subpage Hero Header Section -->
+    <section class="subpage-hero">
+      <div class="container" data-animate="fade-in-up">
+        <h1>Completed Projects Case Gallery</h1>
+        <div class="breadcrumbs">
+          <a href="index.html">Home</a> <span>/</span> Gallery
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery section -->
+    <section class="section-padding" style="background-color: var(--color-bg-white);">
+      <div class="container">
+        
+        <!-- Filter Button Group target -->
+        <div id="gallery-filters" class="filter-btn-group" data-animate="fade-in-up">
+          <!-- Populated dynamically via JS (e.g. All, Kitchen, Bathroom) -->
+          <button class="filter-btn active">All</button>
+        </div>
+        
+        <!-- Grid Items target -->
+        <div id="gallery-grid" class="gallery-grid">
+          <div class="gallery-item skeleton" style="height:250px;"></div>
+          <div class="gallery-item skeleton" style="height:250px;"></div>
+          <div class="gallery-item skeleton" style="height:250px;"></div>
+          <div class="gallery-item skeleton" style="height:250px;"></div>
+          <div class="gallery-item skeleton" style="height:250px;"></div>
+          <div class="gallery-item skeleton" style="height:250px;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="container section-padding">
+      <div class="cta-banner" data-animate="fade-in-up">
+        <h2>Want The Same Premium Results in Your Home?</h2>
+        <p>Book a consultation with our projects estimator. We guide you through layout designs and provide upfront firm quotes.</p>
+        <div class="cta-group">
+          <a class="btn btn-primary" href="contact.html">Get Started Online</a>
+          <a class="btn btn-secondary" href="tel:18005550190" style="background:var(--color-bg-white); border:none; color:var(--color-primary);">Call Dispatch Office</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Reusable Footer -->
+  <footer id="site-footer"></footer>
+
+</body>
+</html>

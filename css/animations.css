@@ -1,0 +1,39 @@
+/* Scroll-driven entrance effects */
+[data-animate] {
+  opacity: 0;
+  transition: opacity var(--transition-slow), transform var(--transition-slow);
+}
+
+[data-animate="fade-in-up"] {
+  transform: translateY(30px);
+}
+
+[data-animate="fade-in-left"] {
+  transform: translateX(-30px);
+}
+
+[data-animate="fade-in-right"] {
+  transform: translateX(30px);
+}
+
+/* Activated states via Intersection Observer */
+.animated[data-animate] {
+  opacity: 1;
+  transform: translate(0) scale(1);
+}
+
+/* Keyframes animations */
+@keyframes slide-in-down {
+  0% { transform: translateY(-100%); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes fade-in-up {
+  0% { transform: translateY(20px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes skeleton-loading {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}

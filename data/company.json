@@ -1,0 +1,74 @@
+{
+  "name": "ProFlow Plumbing",
+  "tagline": "Professional Plumbing Solutions You Can Trust",
+  "licenseNumber": "LIC #PL-89432-B",
+  "phone": "(800) 555-0199",
+  "displayPhone": "1-800-555-0199",
+  "emergencyPhone": "(800) 555-0190",
+  "email": "info@proflowplumbing.com",
+  "address": {
+    "street": "1428 Riverbend Dr, Suite 100",
+    "city": "Metroville",
+    "state": "CA",
+    "zip": "90210",
+    "display": "1428 Riverbend Dr, Metroville, CA 90210"
+  },
+  "coordinates": {
+    "latitude": "34.0522",
+    "longitude": "-118.2437"
+  },
+  "hours": [
+    { "days": "Monday - Friday", "time": "7:00 AM - 7:00 PM" },
+    { "days": "Saturday", "time": "8:00 AM - 4:00 PM" },
+    { "days": "Sunday / Emergencies", "time": "24/7 Availability" }
+  ],
+  "stats": {
+    "yearsExperience": 15,
+    "jobsCompleted": "18,430+",
+    "licensedInsured": true,
+    "satisfactionGuarantee": "100%",
+    "teamSize": 12
+  },
+  "socials": {
+    "facebook": "https://facebook.com/proflowplumbing",
+    "twitter": "https://twitter.com/proflowplumbing",
+    "instagram": "https://instagram.com/proflowplumbing",
+    "linkedin": "https://linkedin.com/company/proflowplumbing"
+  },
+  "aboutShort": "ProFlow Plumbing is Metroville's leading local choice for standard residential installations, complicated commercial pipelines, and immediate 24-hour emergency plumbing repairs. With 15+ years of trusted experience, our team of certified specialists guarantees honest pricing and clean work.",
+  "aboutLong": "Founded in 2011, ProFlow Plumbing started with a single truck and a simple mission: to treat every customer's home like our own. Over the past 15 years, we have grown into one of the region's most reputable plumbing crews, but we've kept our dedication to quality, integrity, and timely service. Each technician is background-checked, fully licensed, and equipped to solve any plumbing challenge on the spot.",
+  "values": [
+    {
+      "title": "Unmatched Integrity",
+      "text": "We quote prices upfront with zero hidden margins. If we discover something unexpected, we inform you immediately before work begins."
+    },
+    {
+      "title": "Clean Workspace Guarantee",
+      "text": "Our technicians wear protective shoe coverings and respect your home. We clean our work area thoroughly before leaving."
+    },
+    {
+      "title": "Lifetime Warranties",
+      "text": "We stand behind our materials and craftsmanship. Standard installs come with multi-year warranties so you remain stress-free."
+    }
+  ],
+  "team": [
+    {
+      "name": "Marcus Vance",
+      "role": "Founder & Master Plumber",
+      "image": "assets/images/team/member-1.svg",
+      "bio": "Marcus has over 20 years of experience in system layout and repiping. He oversees all commercial operations."
+    },
+    {
+      "name": "Sarah Miller",
+      "role": "Customer Care Supervisor",
+      "image": "assets/images/team/member-2.svg",
+      "bio": "Sarah manages our dispatch team and makes sure urgent emergency repairs are routed to active trucks in minutes."
+    },
+    {
+      "name": "David Kim",
+      "role": "Lead Leak-Detection Specialist",
+      "image": "assets/images/team/member-3.svg",
+      "bio": "With state-of-the-art acoustic gear, David uncovers hidden slab leaks without tearing up your floor."
+    }
+  ]
+}

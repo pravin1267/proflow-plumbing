@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <defs>
+    <linearGradient id="fav-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9" />
+      <stop offset="100%" stop-color="#1E3A8A" />
+    </linearGradient>
+  </defs>
+  <path d="M 16 4 C 16 4, 25 14, 25 21 C 25 26, 21 30, 16 30 C 11 30, 7 26, 7 21 C 7 14, 16 4, 16 4 Z" fill="url(#fav-grad)"/>
+</svg>
